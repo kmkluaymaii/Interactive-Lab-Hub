@@ -2,7 +2,7 @@
 
 
 # Interactive Prototyping: The Clock of Pi
-**NAMES OF COLLABORATORS:** Afroza Aktar, Rawisara Chairat, Lamiah Khan, Xiaoxi Xu
+**Afroza Aktar, Rawisara Chairat, Lamiah Khan, Xiaoxi Xu**
 
 **Please indicate anyone you collaborated with on this Lab here.**
 Be generous in acknowledging their contributions! And also recognizing any other influences (e.g. from YouTube, Github, Twitter) that informed your design. 
