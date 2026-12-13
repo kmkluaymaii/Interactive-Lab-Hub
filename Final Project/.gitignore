@@ -1,0 +1,25 @@
+
+# Credentials and API keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# Generated photos and runtime data
+fortune_sessions/
+next_fortune_number.txt
+
+# Backup files
+*.bak

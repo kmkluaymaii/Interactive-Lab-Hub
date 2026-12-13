@@ -1,0 +1,4 @@
+paho-mqtt>=1.6,<3
+pygame>=2.1
+adafruit-blinka
+adafruit-circuitpython-apds9960
