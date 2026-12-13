@@ -4,15 +4,7 @@
 # Interactive Prototyping: The Clock of Pi
 **Afroza Aktar, Rawisara Chairat, Lamiah Khan, Xiaoxi Xu**
 
-**Please indicate anyone you collaborated with on this Lab here.**
-Be generous in acknowledging their contributions! And also recognizing any other influences (e.g. from YouTube, Github, Twitter) that informed your design. 
-
-***Update your [parts list inventory](partslist.md)***
-
 ## The Report
-This readme.md page in your own repository should be edited to include the work you have done. You can delete everything but the headers and the sections between the \*\*\***stars**\*\*\*. Write the answers to the questions under the starred sentences. Include any material that explains what you did in this lab hub folder, and link it in the readme.
-
-Labs are due on Sunday midnight. Make sure this page is linked to on your main class hub page.
 
 ## Part A. 
 ### Connect to your Pi
@@ -125,9 +117,6 @@ https://github.com/user-attachments/assets/d7a301a1-a5b7-4e5f-b39e-851d14ac3355
 <br><br>
 
 
-\*\*\***Include a picture of your own Raspberry Pi displaying the piscreen.service with your unique MAC address. Additionally, please provide another picture showing the successful completion of the screen test.**\*\*\*
-
-
 ## Part D. 
 ### Set up the Display Clock Demo
 
@@ -192,13 +181,9 @@ One suggestion is to let users choose their own flowers and colors. They could m
 
 **Feedback :** Lovely drawings! We shared similar ideas about the flower clock hh. I like your flower clock very much because I think it's a beautiful and clear visualization of hour, minutes and seconds. And the process of flower blossom is a symbol of time already, so it's an interesting metaphor. Maybe you can think about adding something to tell the difference between a.m and p.m.? And another thing about the motion, are you going to make 60 states, 60 pictures for each flower to show every exact seconds? Or how are you gonna divide? It's a practical question for prototyping. [View their project ↗]()
 
-
-\*\*\***Put a copy of your code in your Lab 2 Github repo.**\*\*\*
-Code files: hour_flower_clock.py, minute_flower_clock.py, second_flower_clock.py
+**Code files:** hour_flower_clock.py, minute_flower_clock.py, second_flower_clock.py
 
 ## Make a short video of your modified barebones PiClock
-
-\*\*\***Take a video of your barely modified PiClock.**\*\*\*
 
 After you edit and work on the scripts for Lab 2, the files should be upload back to your own GitHub repo! You can push to your personal github repo by adding the files here, commiting and pushing.
 
@@ -239,10 +224,7 @@ For the minute portion of the flower clock, we designed a 12-petal flower, with 
 
 We also built an Hour Flower feature: a 12-petal sunflower with large, rounded golden-orange petals and a classic brown seeded center, set against a solid black background. As the hours pass, one petal falls at a time, with the flower reaching full bloom at both midnight and noon. To make the passage of time more visually engaging, every four seconds, a large visible chunk breaks off the current hour’s petal, gradually shrinking as it falls before merging into the small pile growing on the ground. Additionally, the petal on the flower itself visibly shrinks approximately every six minutes, making the progression easy to notice at a glance. Meanwhile, a small sun arcs across the sky from 5 AM to 8 PM, transitioning into a crescent moon throughout the night. Finally, the bottom of the display shows the live time, a percentage counting down to the next petal fall, and “X petal fell,” which corresponds to the current 12-hour clock digit.
 
-
-\*\*\***Put a copy of your code in your Lab 2 Github repo.**\*\*\*
-
-\*\*\***Video**\*\*\*
+**Video**
 
 
 
