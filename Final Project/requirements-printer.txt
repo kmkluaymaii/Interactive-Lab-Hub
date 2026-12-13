@@ -1,0 +1,6 @@
+bleak==3.1.0
+dbus-fast==5.2.0
+-e git+https://github.com/eraldonio/funprint.git@8d9b893af69448e299f9f9b2f07db68d6448916c#egg=funprint
+pillow==13.0.0
+purrint==0.1.1
+typing_extensions==4.16.0
